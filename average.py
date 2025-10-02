@@ -7,8 +7,8 @@ math=float(input("enter the marks of subject 5: "))
 #CALCULATE TOTAL,AVERGAE AND PERCETAGE
 total=hindi+english+science+history+math 
 average = total / 5
-percentage = (total/500)*100
-
+percentage = (total/1000)*100
+#COMMENT
 print("total marks:",total)
 print("average marks:",average)
 print("percentage:",percentage,"%")
